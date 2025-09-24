@@ -1,0 +1,14 @@
+{
+  "name": "rf2_ui_icons_generator",
+  "version": "1.0.0",
+  "description": "UI cars preview icons generator for rFactor 2",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Nick9320",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.31.3"
+  }
+}
